@@ -84,11 +84,8 @@ Bu depo yalnızca proje kodlarını, ayarlarını ve özel sahne/UI varlıkları
   - Motion-capture animasyon klipleri (`AnimationClip` referansları) boş (`Missing`) geleceği için karakterler mocap yerine tamamen prosedürel `GladiatorMotion` hareket sistemine düşer.
   - Tüm yürüme, savurma, blok ve darbe animasyonları prosedürel olarak oynamaya devam eder; ancak mocap tabanlı geçiş detayları görülmez.
 
-### 3. `YughuesFreeManmadeMaterials` (`Assets/YughuesFreeManmadeMaterials/`) & `FurnishedCabin` (`Assets/FurnishedCabin/`)
-- **Bağlı Olduğu Yer:** `GladiatorArena` sahnesi veya script'leri tarafından **referans verilmiyor**.
-- **Olmadan Çalışır mı?** Evet — eksiklikleri **hiçbir etki yaratmaz**.
 
-### 4. Unity Package Manager (UPM) Paketleri (`Packages/manifest.json`)
+### 3. Unity Package Manager (UPM) Paketleri (`Packages/manifest.json`)
 - `com.unity.cinemachine`, `com.unity.render-pipelines.universal`, `com.unity.inputsystem`, `com.unity.ugui` gibi paketler `Packages/manifest.json` üzerinden projeyi Unity `6000.6.7f1` ile açtığınızda otomatik olarak indirilir; ekstra manuel kurulum gerekmez.
 
 ---
