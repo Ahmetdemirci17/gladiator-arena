@@ -21,6 +21,30 @@ Ana sahne: `Assets/Scenes/GladiatorArena.unity`
 
 ---
 
+## Ekran Görüntüleri
+
+| Arena Genel Bakış | 10 Karakter Kadrosu |
+| --- | --- |
+| ![Arena Genel Bakış](docs/screenshots/01_arena_overview.png) | ![10 Karakter Kadrosu](docs/screenshots/02_all10_roster.png) |
+
+| Marcus — Kalkan Savunması | Koda — Dikenli Gürz & Kalkan |
+| --- | --- |
+| ![Marcus Kalkan](docs/screenshots/03_marcus_guard.png) | ![Koda Kalkan](docs/screenshots/04_koda_guard.png) |
+
+| Lina — Bıçak Kasırgası | Kenji — Çift El Katana |
+| --- | --- |
+| ![Lina Ulti](docs/screenshots/05_lina_ult_whirlwind.png) | ![Kenji Katana](docs/screenshots/06_kenji_katana.png) |
+
+| Ronan — Kapan Tuzağı | Torg — Çivili Savaş Sopası |
+| --- | --- |
+| ![Ronan Kapan](docs/screenshots/07_ronan_bear_trap.png) | ![Torg Sopa](docs/screenshots/08_torg_warclub.png) |
+
+| Bram — Yatay Ağır Savurma | Bram — Yukarıdan Aşağı Yarma |
+| --- | --- |
+| ![Bram Sağdan Sola](docs/screenshots/09_bram_heavy_r2l.png) | ![Bram Yukarıdan Aşağı](docs/screenshots/10_bram_heavy_overhead.png) |
+
+---
+
 ## Kontroller
 
 | Eylem | Tuş |
