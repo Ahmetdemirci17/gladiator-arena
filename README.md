@@ -44,13 +44,17 @@ Ana sahne: `Assets/Scenes/GladiatorArena.unity`
 Bu depo yalnızca proje kodlarını, ayarlarını ve özel sahne/UI varlıklarını içerir. Üçüncü taraf Unity Asset Store paketleri `.gitignore` ile hariç tutulmuştur. Projeyi açtığınızda **hangi paketin ne işe yaradığı** ve **eksikliğinde ne olduğu** aşağıdadır:
 
 ### 1. `3D Medieval Weaponry` → `Assets/AdobeMano/Medieval Weaponry/`
+- **Asset Store Linki:** https://assetstore.unity.com/packages/3d/props/3d-medieval-weaponry-308065 *(AdobeMano — Ücretsiz)*
 - **Bağlı Olduğu Yer:** `Assets/GladiatorArena/Resources/GladiatorWeaponAssetLibrary.asset`, `GladiatorRigBuilder.cs`, `ArenaGameLoop.cs`
 - **Olmadan Çalışır mı?** Evet — proje **derlenir ve çalışır**, ancak aşağıdaki görsel özellikler devre dışı kalır:
   - **Marcus** (`Sword_02`, `Shield_04`), **Koda** (`Shield_02`), **Vex** (`Sword_01` benzeri kılıç modeli) ve **Lina** (`Sword_03` çift hançer) için 3D model yerine `GladiatorRigBuilder` tarafından üretilen prosedürel silah/kalkan geometrilerine düşülür.
   - Colosseum duvarındaki silah/kalkan ganimet sergileri (`ArenaArmoryTrophies`) oluşmaz.
 - **Not:** Paketi içe aktardıktan sonra URP projesinde pembe materyal görünmemesi için `Assets/AdobeMano/Medieval Weaponry/` materyallerini **Universal Render Pipeline/Lit** shader'ına dönüştürmeniz gerekir.
 
-### 2. `Human Melee Animations FREE` → `Assets/Kevin Iglesias/` & `32 RPG Animations` → `Assets/Blink/`
+### 2. `Human Melee Animations FREE` → `Assets/Kevin Iglesias/` & `FREE - 32 RPG Animations` → `Assets/Blink/`
+- **Asset Store Linkleri:**
+  - **Human Melee Animations FREE** *(Kevin Iglesias — Ücretsiz)*: https://assetstore.unity.com/packages/3d/animations/human-melee-animations-free-165785
+  - **FREE - 32 RPG Animations** *(Blink — Ücretsiz)*: https://assetstore.unity.com/packages/3d/animations/free-32-rpg-animations-215058
 - **Bağlı Olduğu Yer:** `Assets/GladiatorArena/Resources/GladiatorAnimationLibrary.asset`, `GladiatorHumanoidDriver.cs`
 - **Olmadan Çalışır mı?** Evet — proje **derlenir ve oynanır**, ancak:
   - Motion-capture animasyon klipleri (`AnimationClip` referansları) boş (`Missing`) geleceği için karakterler mocap yerine tamamen prosedürel `GladiatorMotion` hareket sistemine düşer.
@@ -68,5 +72,5 @@ Bu depo yalnızca proje kodlarını, ayarlarını ve özel sahne/UI varlıkları
 ## Kurulum ve Çalıştırma
 
 1. Depoyu klonlayın ve Unity Hub üzerinden **Unity `6000.6.7f1`** ile açın (UPM paketleri otomatik yüklenir).
-2. *(İsteğe bağlı ama görsel/animasyon bütünlüğü için önerilen)* Yukarıdaki **3D Medieval Weaponry**, **Kevin Iglesias - Human Melee Animations FREE** ve **Blink - 32 RPG Animations** paketlerini Asset Store'dan projeye içe aktarın.
+2. *(İsteğe bağlı ama görsel/animasyon bütünlüğü için önerilen)* Yukarıdaki bağlantılardan [3D Medieval Weaponry](https://assetstore.unity.com/packages/3d/props/3d-medieval-weaponry-308065), [Human Melee Animations FREE](https://assetstore.unity.com/packages/3d/animations/human-melee-animations-free-165785) ve [FREE - 32 RPG Animations](https://assetstore.unity.com/packages/3d/animations/free-32-rpg-animations-215058) paketlerini Asset Store'dan projeye içe aktarın.
 3. `Assets/Scenes/GladiatorArena.unity` sahnesini açıp **Play** tuşuna basın.
