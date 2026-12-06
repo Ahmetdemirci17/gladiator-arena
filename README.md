@@ -23,25 +23,21 @@ Ana sahne: `Assets/Scenes/GladiatorArena.unity`
 
 ## Ekran Görüntüleri
 
-| Arena Genel Bakış | 10 Karakter Kadrosu |
-| --- | --- |
-| ![Arena Genel Bakış](docs/screenshots/01_arena_overview.png) | ![10 Karakter Kadrosu](docs/screenshots/02_all10_roster.png) |
+### 1. Ana Menü ve 10 Gladyatör Seçim Ekranı
+Canlı Colosseum arenasında **10 farklı gladyatörün** silah, istatistik ve özel yeteneklerini önizleyerek seçim yapılabilen başlangıç ekranı.
+![Ana Menü ve 10 Karakter Seçimi](docs/screenshots/01_title_character_select.png)
 
-| Marcus — Kalkan Savunması | Koda — Dikenli Gürz & Kalkan |
+| 2. Serbest Arena (Free-for-All) Çatışması | 3. Savuşturma (Parry) ve Karşı Darbe |
 | --- | --- |
-| ![Marcus Kalkan](docs/screenshots/03_marcus_guard.png) | ![Koda Kalkan](docs/screenshots/04_koda_guard.png) |
+| Tüm rakiplerin hem oyuncuyla hem birbirleriyle savaştığı canlı arena HUD'u, can/stamina barları ve dalga sayacı.<br>![Serbest Arena Çatışması](docs/screenshots/02_arena_ffa_combat.png) | Zamanında kalkan/blok (`Sağ Tık`) açıldığında **SAVUŞTURMA!** tetiklenir; hasarı sıfırlar, saldırganı sersemletir ve staminasını ağır şekilde düşürür.<br>![Savuşturma ve Karşı Darbe](docs/screenshots/03_parry_counter.png) |
 
-| Lina — Bıçak Kasırgası | Kenji — Çift El Katana |
+| 4. Ağır Saldırı ve Zırh Kırma (`Q`) | 5. Ronan — Demir Kapan Tuzağı (`R`) |
 | --- | --- |
-| ![Lina Ulti](docs/screenshots/05_lina_ult_whirlwind.png) | ![Kenji Katana](docs/screenshots/06_kenji_katana.png) |
+| Bram gibi ağır karakterlerin dev silahlarıyla yaptığı, yüksek stamina harcayan ama zırh ve omuzluk koparan güçlü darbeler.<br>![Bram Ağır Yarma](docs/screenshots/04_bram_heavy_cleave.png) | Ronan yere **Demir Kapan** bırakır; basan rakipler **SABİTLENDİ!** durumuna girer ve kanama hasarı alır.<br>![Ronan Kapan Tuzağı](docs/screenshots/05_ronan_snare_trap.png) |
 
-| Ronan — Kapan Tuzağı | Torg — Çivili Savaş Sopası |
+| 6. Lina — Bıçak Kasırgası (`R`) | 7. Dalga Sonu Yükseltme Kartları |
 | --- | --- |
-| ![Ronan Kapan](docs/screenshots/07_ronan_bear_trap.png) | ![Torg Sopa](docs/screenshots/08_torg_warclub.png) |
-
-| Bram — Yatay Ağır Savurma | Bram — Yukarıdan Aşağı Yarma |
-| --- | --- |
-| ![Bram Sağdan Sola](docs/screenshots/09_bram_heavy_r2l.png) | ![Bram Yukarıdan Aşağı](docs/screenshots/10_bram_heavy_overhead.png) |
+| Lina'nın çift hançerle 360° dönerek yakındaki rakiplere çoklu vuruş ve **KANAMA** uyguladığı özel yeteneği.<br>![Lina Bıçak Kasırgası](docs/screenshots/06_lina_special_whirlwind.png) | Her dalga tamamlandığında 6 seçenekli havuzdan rastgele sunulan 3 güçlendirme kartından biri (`1`, `2`, `3`) seçilir.<br>![Dalga Sonu Yükseltme Kartları](docs/screenshots/07_wave_upgrade_cards.png) |
 
 ---
 
