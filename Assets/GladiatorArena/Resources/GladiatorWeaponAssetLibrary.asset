@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d63e1d31b548cdb7a97188695282c53, type: 3}
+  m_Name: GladiatorWeaponAssetLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::GladiatorArena.GladiatorWeaponAssetLibrary
+  marcusSword:
+    prefab: {fileID: 919132149155446097, guid: 077432212731a7447a02c9e01c3c78f0, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 2.05, y: 2.05, z: 2.05}
+  marcusShield:
+    prefab: {fileID: 919132149155446097, guid: 5d147e50a8ed26d46b112734e78a094e, type: 3}
+    localPosition: {x: 0, y: 0.015, z: 0.138}
+    localEulerAngles: {x: 0, y: 180, z: 0}
+    localScale: {x: 1.72, y: 1.72, z: 1.72}
+  kodaShield:
+    prefab: {fileID: 919132149155446097, guid: a1214ca6e4ef2a54a8148889daa3d9ae, type: 3}
+    localPosition: {x: 0, y: 0.015, z: 0.112}
+    localEulerAngles: {x: 0, y: 180, z: 0}
+    localScale: {x: 1.76, y: 1.76, z: 1.76}
+  vexSabre:
+    prefab: {fileID: 0}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 1, y: 1, z: 1}
+  linaBladeRight:
+    prefab: {fileID: 919132149155446097, guid: ba0341e82fe57a841981e32d4da1e98e, type: 3}
+    localPosition: {x: 0, y: -0.007, z: 0.013}
+    localEulerAngles: {x: 5, y: 0, z: 0}
+    localScale: {x: 1.82, y: 1.82, z: 1.82}
+  linaBladeLeft:
+    prefab: {fileID: 919132149155446097, guid: ba0341e82fe57a841981e32d4da1e98e, type: 3}
+    localPosition: {x: 0, y: -0.007, z: 0.013}
+    localEulerAngles: {x: 5, y: 0, z: 0}
+    localScale: {x: 1.82, y: 1.82, z: 1.82}
+  arenaTrophyShields:
+  - prefab: {fileID: 919132149155446097, guid: 04d20903ab69df54a9037ecc87eb10d4, type: 3}
+    localPosition: {x: 0, y: 0, z: 0.04}
+    localEulerAngles: {x: 0, y: 180, z: 0}
+    localScale: {x: 3.2, y: 3.2, z: 3.2}
+  - prefab: {fileID: 919132149155446097, guid: a1214ca6e4ef2a54a8148889daa3d9ae, type: 3}
+    localPosition: {x: 0, y: 0, z: 0.14}
+    localEulerAngles: {x: 0, y: 180, z: 0}
+    localScale: {x: 3.1, y: 3.1, z: 3.1}
+  - prefab: {fileID: 919132149155446097, guid: 3bbef0cb5df9e704f825bb0ffb66b0de, type: 3}
+    localPosition: {x: 0, y: 0, z: 0.04}
+    localEulerAngles: {x: 0, y: 180, z: 0}
+    localScale: {x: 3.2, y: 3.2, z: 3.2}
+  - prefab: {fileID: 919132149155446097, guid: 5d147e50a8ed26d46b112734e78a094e, type: 3}
+    localPosition: {x: 0, y: 0, z: 0.09}
+    localEulerAngles: {x: 0, y: 180, z: 0}
+    localScale: {x: 2.8, y: 2.8, z: 2.8}
+  arenaTrophySpears:
+  - prefab: {fileID: 919132149155446097, guid: e0b35ba65ac7eb54ab0da57e685dd978, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 2.5, y: 2.5, z: 2.5}
+  - prefab: {fileID: 919132149155446097, guid: 22490c8f31c232945b8e1824ba7c570c, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 2.4, y: 2.4, z: 2.4}
+  - prefab: {fileID: 919132149155446097, guid: 9cd6e894b8ab61c409e2463e34dfe616, type: 3}
+    localPosition: {x: 0, y: 0, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 2.3, y: 2.3, z: 2.3}
+  arenaTrophySwords:
+  - prefab: {fileID: 919132149155446097, guid: 11ff495e95ace5b44be3245c383ce074, type: 3}
+    localPosition: {x: 0, y: -0.4, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 2.6, y: 2.6, z: 2.6}
+  - prefab: {fileID: 919132149155446097, guid: 5d3bb9ea799eeac43b879f7411b3f312, type: 3}
+    localPosition: {x: 0, y: -0.35, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 2.5, y: 2.5, z: 2.5}
+  - prefab: {fileID: 919132149155446097, guid: 9ae5347567d0ef4429f467a35d502c22, type: 3}
+    localPosition: {x: 0, y: -0.35, z: 0}
+    localEulerAngles: {x: 0, y: 0, z: 0}
+    localScale: {x: 2.2, y: 2.2, z: 2.2}

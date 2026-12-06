@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c7461fdf0940841ba4f28a0da1fca1a, type: 3}
+  m_Name: GladiatorAnimationLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::GladiatorArena.GladiatorAnimationLibrary
+  maleRigPrefab: {fileID: 919132149155446097, guid: 2faa610713d3b3c439473daa55e8c60a, type: 3}
+  femaleRigPrefab: {fileID: 919132149155446097, guid: 1841c298173cdad4db8df8602c8f1c8d, type: 3}
+  maleClips:
+    idleRelaxed: {fileID: -2576967968662016515, guid: 56fd86b76fc74d24d83522069f5deb9b, type: 3}
+    combatIdle1H: {fileID: 3094330708855449807, guid: d4532f1415d75034a8a42ade4be07f5c, type: 3}
+    combatIdle2H: {fileID: 3094330708855449807, guid: ce335e3672a166b4294bc9de4004a190, type: 3}
+    combatIdlePolearm: {fileID: 3094330708855449807, guid: ba910604ba8bc7941bbd1905f1dcc09e, type: 3}
+    runForward: {fileID: 3094330708855449807, guid: 6deac83e30d8acd4cbb8c7d8a11545bd, type: 3}
+    runBackward: {fileID: 3094330708855449807, guid: a8e6c7cf678a13541a726c2ae9ec00e3, type: 3}
+    strafeLeft: {fileID: 3094330708855449807, guid: 8345db46ec1fd9246874dfd961c7acec, type: 3}
+    strafeRight: {fileID: 3094330708855449807, guid: a333b7b43cbe387438f463c8b67a349c, type: 3}
+    attack1HRight: {fileID: 3094330708855449807, guid: ef751e951ed91ed4fbc94d82726c9eed, type: 3}
+    attack1HLeft: {fileID: 3094330708855449807, guid: fcae9c41b8da9dc46974f5351a44bb66, type: 3}
+    attack1HAlt: {fileID: 416870459326255563, guid: 3d7c10dfb76b352458c6ee3cf1acd54f, type: 3}
+    attackShield: {fileID: 3094330708855449807, guid: 39df77266a31a2547b7cc6c67a54a62c, type: 3}
+    attack2HPrimary: {fileID: 3094330708855449807, guid: a3b2bd75dc433e742844e9c7e0ecb01e, type: 3}
+    attack2HAlt: {fileID: 416870459326255563, guid: 337a802e1a50ad746827a890f372c41e, type: 3}
+    attackPolearm: {fileID: 3094330708855449807, guid: 04d7996e4b80c684a97630c930541aff, type: 3}
+    blockLoop: {fileID: 6589092039564311902, guid: a8bd4d740daa72c46bbff25e229c4ad2, type: 3}
+    rollForward: {fileID: 416870459326255563, guid: 5fad9ecdaa1678b408a01f37c5ca69e8, type: 3}
+    rollBackward: {fileID: 416870459326255563, guid: 57d50d7ecb0231244b77aacf40cacf29, type: 3}
+    rollLeft: {fileID: 416870459326255563, guid: 7593128404f726548964f394a5d15132, type: 3}
+    rollRight: {fileID: 416870459326255563, guid: 50e0d5f0490eb5a45b0b5952db236f7d, type: 3}
+    getHit: {fileID: 3094330708855449807, guid: e191b1e6013333f4f8fcf7db4018a4d2, type: 3}
+    stunnedLoop: {fileID: -864111735752226204, guid: 8f760fa0100eb634b937fa931744496e, type: 3}
+    specialBuff: {fileID: 416870459326255563, guid: 20349140a3cb83e4d883e1456c7783d5, type: 3}
+  femaleClips:
+    idleRelaxed: {fileID: 3094330708855449807, guid: 0f69fd4f4ad106447896fb775199ed37, type: 3}
+    combatIdle1H: {fileID: 3094330708855449807, guid: c163a36c98396ee4488ff914e337cf3c, type: 3}
+    combatIdle2H: {fileID: 3094330708855449807, guid: 1ad5e2c82dc0082448aa849151560b5d, type: 3}
+    combatIdlePolearm: {fileID: 3094330708855449807, guid: a49687cd25f3bf543a12433d4e815a73, type: 3}
+    runForward: {fileID: 3094330708855449807, guid: 40786e67f3ceb094b9c00543f295cb5f, type: 3}
+    runBackward: {fileID: 3094330708855449807, guid: b7ff898919f115a4095d79af0129756f, type: 3}
+    strafeLeft: {fileID: 3094330708855449807, guid: 170eb8694c2f28e4080b789b627f6ce6, type: 3}
+    strafeRight: {fileID: 3094330708855449807, guid: 257eb7fb2a8472f4f9302dd6a641828f, type: 3}
+    attack1HRight: {fileID: 3094330708855449807, guid: 408142c06e2d48c4db8065d1fbbcc8eb, type: 3}
+    attack1HLeft: {fileID: 3094330708855449807, guid: b3d13322675e10d47aa75892a620c7bc, type: 3}
+    attack1HAlt: {fileID: 416870459326255563, guid: 3d7c10dfb76b352458c6ee3cf1acd54f, type: 3}
+    attackShield: {fileID: 3094330708855449807, guid: 6683d02f31b83724daa4714c986bd1f5, type: 3}
+    attack2HPrimary: {fileID: 3094330708855449807, guid: 48fa84abc2c3a744e8561044d83beb93, type: 3}
+    attack2HAlt: {fileID: 416870459326255563, guid: 337a802e1a50ad746827a890f372c41e, type: 3}
+    attackPolearm: {fileID: 3094330708855449807, guid: 8427f593ea039e74fb73c8088e896c9a, type: 3}
+    blockLoop: {fileID: 6589092039564311902, guid: a8bd4d740daa72c46bbff25e229c4ad2, type: 3}
+    rollForward: {fileID: 416870459326255563, guid: 5fad9ecdaa1678b408a01f37c5ca69e8, type: 3}
+    rollBackward: {fileID: 416870459326255563, guid: 57d50d7ecb0231244b77aacf40cacf29, type: 3}
+    rollLeft: {fileID: 416870459326255563, guid: 7593128404f726548964f394a5d15132, type: 3}
+    rollRight: {fileID: 416870459326255563, guid: 50e0d5f0490eb5a45b0b5952db236f7d, type: 3}
+    getHit: {fileID: 3094330708855449807, guid: 33ead5f6ecd30db40bc9209ff361f049, type: 3}
+    stunnedLoop: {fileID: -864111735752226204, guid: 8f760fa0100eb634b937fa931744496e, type: 3}
+    specialBuff: {fileID: 416870459326255563, guid: 20349140a3cb83e4d883e1456c7783d5, type: 3}
